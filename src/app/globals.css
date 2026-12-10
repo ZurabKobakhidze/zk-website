@@ -1,60 +1,34 @@
 @import "tailwindcss";
 
-:root {
-  /* Backgrounds */
-  --background: #ffffff;
-  --bg-dark: #0b0b0f;
-  --bg-light: #fafaf9;
+@theme {
+  /* Colors: same names as the Figma variables */
+  --color-page: #0a0a0b; /* bg/page */
+  --color-surface: #141416; /* bg/surface: cards */
+  --color-media: #1c1c1f; /* bg/media: tags, media placeholder */
+  --color-line: #26262a; /* border/default */
+  --color-line-strong: #3a3a40; /* border/strong: secondary button */
+  --color-fg: #ededed; /* text/primary */
+  --color-fg-muted: #a1a1a8; /* text/secondary */
+  --color-fg-subtle: #8a8a92; /* text/subtle */
+  --color-accent: #5ab4ff; /* accent (text on it: page) */
+  --color-accent-hover: #7cc4ff;
 
-  /* Text */
-  --foreground: #0e1012;
-  --text-secondary: #6b7280;
-  --text-muted: #a0aaba;
-
-  /* Accent */
-  --accent: #007afc;
-  --accent-hover: #0062d4;
-
-  /* UI */
-  --border: #e5e7eb;
-  --card: #ffffff;
-  --radius: 0.75rem;
-
-  /* Shadows */
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
-
-  /* Easing */
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  /* Motion */
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-bg-dark: var(--bg-dark);
-  --color-bg-light: var(--bg-light);
-  --color-foreground: var(--foreground);
-  --color-text-secondary: var(--text-secondary);
-  --color-text-muted: var(--text-muted);
-  --color-accent: var(--accent);
-  --color-accent-hover: var(--accent-hover);
-  --color-border: var(--border);
-  --color-card: var(--card);
-  --font-sans: var(--font-noto-sans);
+  --font-display: var(--font-space-grotesk), var(--font-georgian), sans-serif;
+  --font-sans: var(--font-inter), var(--font-georgian), sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
 
-.dark {
-  --background: #0e1012;
-  --bg-light: #111113;
-  --foreground: #ededed;
-  --text-secondary: #9ca3af;
-  --text-muted: #6b7280;
-  --border: #1f2937;
-  --card: #18181b;
+html {
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--color-page);
+  color: var(--color-fg);
   font-family: var(--font-sans);
 }
